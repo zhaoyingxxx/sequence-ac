@@ -1,0 +1,18 @@
+[
+  {
+    "mean_return": 1407.3400296767552,
+    "std_return": 353.70892334060534,
+    "normalized_score": 43.86482157681714,
+    "mean_episode_length": 453.3333333333333,
+    "n_episodes": 3,
+    "step": 250
+  },
+  {
+    "mean_return": 1324.536030928294,
+    "std_return": 160.43338604214688,
+    "normalized_score": 41.32058562233399,
+    "mean_episode_length": 426.6666666666667,
+    "n_episodes": 3,
+    "step": 500
+  }
+]

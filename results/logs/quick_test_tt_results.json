@@ -1,0 +1,52 @@
+{
+  "experiment_name": "quick_test",
+  "dataset_name": "hopper-medium-v2",
+  "algorithm_name": "tt",
+  "seed": 42,
+  "config": {
+    "obs_dim": 11,
+    "act_dim": 3,
+    "embed_dim": 64,
+    "num_heads": 2,
+    "num_layers": 2,
+    "seq_len": 10,
+    "dropout": 0.1,
+    "lr": 0.0001,
+    "max_timestep": 1000,
+    "normalize_obs": true,
+    "normalize_reward": true,
+    "algorithm_name": "tt"
+  },
+  "train_time_seconds": 124.9605450630188,
+  "final_eval": {
+    "mean_return": 1307.1066966056824,
+    "std_return": 301.8627161756282,
+    "normalized_score": 40.785051835119155,
+    "mean_episode_length": 419.6666666666667,
+    "n_episodes": 3
+  },
+  "eval_history": [
+    {
+      "mean_return": 1963.2197490731876,
+      "std_return": 272.8085036564438,
+      "normalized_score": 60.944783774689796,
+      "mean_episode_length": 620.3333333333334,
+      "n_episodes": 3,
+      "step": 250
+    },
+    {
+      "mean_return": 1184.8205788930256,
+      "std_return": 238.10807672320576,
+      "normalized_score": 37.02768815557243,
+      "mean_episode_length": 385.6666666666667,
+      "n_episodes": 3,
+      "step": 500
+    }
+  ],
+  "train_metrics_summary": {
+    "final_tt_loss": 0.25583738774061204,
+    "final_obs_loss": 0.1646035845577717,
+    "final_act_loss": 0.04945827338844538,
+    "final_rew_loss": 0.041775529384613035
+  }
+}

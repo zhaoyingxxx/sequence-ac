@@ -1,0 +1,57 @@
+{
+  "experiment_name": "quick_test",
+  "dataset_name": "hopper-medium-v2",
+  "comparison": {
+    "bc": {
+      "normalized_score": 49.06564839511668,
+      "mean_return": 1576.6046989361446,
+      "std_return": 163.47060386611892,
+      "train_time_seconds": 6.001654863357544,
+      "train_metrics": {
+        "final_bc_loss": 0.1525243827700615
+      }
+    },
+    "dt": {
+      "normalized_score": 40.785051835119155,
+      "mean_return": 1307.1066966056824,
+      "std_return": 301.8627161756282,
+      "train_time_seconds": 93.30385208129883,
+      "train_metrics": {
+        "final_dt_loss": 0.18161319985985755
+      }
+    },
+    "tt": {
+      "normalized_score": 40.785051835119155,
+      "mean_return": 1307.1066966056824,
+      "std_return": 301.8627161756282,
+      "train_time_seconds": 124.9605450630188,
+      "train_metrics": {
+        "final_tt_loss": 0.25583738774061204,
+        "final_obs_loss": 0.1646035845577717,
+        "final_act_loss": 0.04945827338844538,
+        "final_rew_loss": 0.041775529384613035
+      }
+    },
+    "iql": {
+      "normalized_score": 49.06564839511668,
+      "mean_return": 1576.6046989361446,
+      "std_return": 163.47060386611892,
+      "train_time_seconds": 20.78833532333374,
+      "train_metrics": {
+        "final_vf_loss": 0.011625820635817945,
+        "final_qf_loss": 0.46858568653464316,
+        "final_policy_loss": -5310.796962890625
+      }
+    },
+    "td3bc": {
+      "normalized_score": 49.06564839511668,
+      "mean_return": 1576.6046989361446,
+      "std_return": 163.47060386611892,
+      "train_time_seconds": 13.627100944519043,
+      "train_metrics": {
+        "final_critic_loss": 0.19449359737336636,
+        "final_actor_loss": -1.1525965332984924
+      }
+    }
+  }
+}

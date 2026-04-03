@@ -1,0 +1,52 @@
+{
+  "experiment_name": "quick_test",
+  "dataset_name": "hopper-medium-v2",
+  "algorithm_name": "iql",
+  "seed": 42,
+  "config": {
+    "obs_dim": 11,
+    "act_dim": 3,
+    "hidden_dims": [
+      128,
+      128
+    ],
+    "lr": 0.0003,
+    "gamma": 0.99,
+    "tau": 0.005,
+    "iql_tau": 0.7,
+    "beta": 3.0,
+    "normalize_obs": true,
+    "algorithm_name": "iql"
+  },
+  "train_time_seconds": 20.78833532333374,
+  "final_eval": {
+    "mean_return": 1576.6046989361446,
+    "std_return": 163.47060386611892,
+    "normalized_score": 49.06564839511668,
+    "mean_episode_length": 500.0,
+    "n_episodes": 3
+  },
+  "eval_history": [
+    {
+      "mean_return": 1407.3400296767552,
+      "std_return": 353.70892334060534,
+      "normalized_score": 43.86482157681714,
+      "mean_episode_length": 453.3333333333333,
+      "n_episodes": 3,
+      "step": 250
+    },
+    {
+      "mean_return": 1324.536030928294,
+      "std_return": 160.43338604214688,
+      "normalized_score": 41.32058562233399,
+      "mean_episode_length": 426.6666666666667,
+      "n_episodes": 3,
+      "step": 500
+    }
+  ],
+  "train_metrics_summary": {
+    "final_vf_loss": 0.011625820635817945,
+    "final_qf_loss": 0.46858568653464316,
+    "final_policy_loss": -5310.796962890625
+  }
+}

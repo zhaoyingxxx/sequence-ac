@@ -1,0 +1,38 @@
+[
+  {
+    "mean_return": 1546.9659864919554,
+    "std_return": 232.91794659450284,
+    "normalized_score": 48.154969213134606,
+    "mean_episode_length": 488.2,
+    "n_episodes": 10,
+    "eval_mode": "mujoco",
+    "step": 5000
+  },
+  {
+    "mean_return": 1427.601155943085,
+    "std_return": 226.28495775996925,
+    "normalized_score": 44.487365013175975,
+    "mean_episode_length": 452.1,
+    "n_episodes": 10,
+    "eval_mode": "mujoco",
+    "step": 10000
+  },
+  {
+    "mean_return": 1488.1987842285512,
+    "std_return": 157.4529773489896,
+    "normalized_score": 46.34928795132579,
+    "mean_episode_length": 465.7,
+    "n_episodes": 10,
+    "eval_mode": "mujoco",
+    "step": 15000
+  },
+  {
+    "mean_return": 1408.7017105757318,
+    "std_return": 192.28903196128056,
+    "normalized_score": 43.90666058887058,
+    "mean_episode_length": 445.8,
+    "n_episodes": 10,
+    "eval_mode": "mujoco",
+    "step": 20000
+  }
+]

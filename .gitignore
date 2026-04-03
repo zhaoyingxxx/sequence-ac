@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Data files (large)
+data/raw/*.hdf5
+
+# Model checkpoints (large)
+results/checkpoints/
+
+# Logs
+results/logs/*.log
+
+# OS
+.DS_Store

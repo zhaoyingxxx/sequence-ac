@@ -1,0 +1,62 @@
+{
+  "experiment_name": "bc_hopper-medium-v2",
+  "dataset_name": "hopper-medium-v2",
+  "algorithm_name": "bc",
+  "seed": 42,
+  "config": {
+    "obs_dim": 11,
+    "act_dim": 3,
+    "hidden_dims": [
+      256,
+      256
+    ],
+    "embed_dim": 128,
+    "num_heads": 4,
+    "num_layers": 3,
+    "seq_len": 20,
+    "lr": 0.0003,
+    "dropout": 0.1,
+    "max_timestep": 1000,
+    "normalize_obs": true,
+    "normalize_reward": false,
+    "gamma": 0.99,
+    "tau": 0.005,
+    "cql_alpha": 1.0,
+    "iql_tau": 0.7,
+    "beta": 3.0,
+    "alpha": 2.5,
+    "algorithm_name": "bc"
+  },
+  "train_time_seconds": 3.841123104095459,
+  "final_eval": {
+    "mean_return": 1135.250220406791,
+    "std_return": 113.85271180184685,
+    "normalized_score": 35.504589147752576,
+    "mean_episode_length": 359.2,
+    "n_episodes": 5,
+    "eval_mode": "mujoco"
+  },
+  "eval_history": [
+    {
+      "mean_return": 153.44987597291424,
+      "std_return": 3.257651182991403,
+      "normalized_score": 5.337788338763431,
+      "mean_episode_length": 118.2,
+      "n_episodes": 5,
+      "eval_mode": "mujoco",
+      "step": 100
+    },
+    {
+      "mean_return": 1128.4361163217357,
+      "std_return": 205.84756229329918,
+      "normalized_score": 35.29521896185789,
+      "mean_episode_length": 359.2,
+      "n_episodes": 5,
+      "eval_mode": "mujoco",
+      "step": 200
+    }
+  ],
+  "train_metrics_summary": {
+    "final_bc_loss": 0.15860262393951416
+  }
+}

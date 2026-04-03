@@ -1,0 +1,55 @@
+hopper_medium_comparison:
+  dataset_name: hopper-medium-v2
+  train_config:
+    n_steps: 20000
+    batch_size: 512
+    eval_every: 5000
+    save_every: 20000
+    n_eval_episodes: 10
+    target_return: 3600.0
+
+  algorithms:
+    - name: bc
+      config:
+        obs_dim: 11
+        act_dim: 3
+        hidden_dims: [256, 256]
+        lr: 3.0e-4
+
+    - name: cql
+      config:
+        obs_dim: 11
+        act_dim: 3
+        hidden_dims: [256, 256]
+        lr: 3.0e-4
+        gamma: 0.99
+        tau: 0.005
+        cql_alpha: 1.0
+        cql_n_actions: 10
+        normalize_obs: true
+
+    - name: iql
+      config:
+        obs_dim: 11
+        act_dim: 3
+        hidden_dims: [256, 256]
+        lr: 3.0e-4
+        gamma: 0.99
+        tau: 0.005
+        iql_tau: 0.7
+        beta: 3.0
+        normalize_obs: true
+
+    - name: td3bc
+      config:
+        obs_dim: 11
+        act_dim: 3
+        hidden_dims: [256, 256]
+        lr: 3.0e-4
+        gamma: 0.99
+        tau: 0.005
+        alpha: 2.5
+        policy_noise: 0.2
+        noise_clip: 0.5
+        policy_freq: 2
+        normalize_obs: true

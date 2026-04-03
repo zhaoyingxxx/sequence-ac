@@ -1,0 +1,7 @@
+import numpy as np
+import tensorflow as tf
+
+
+def set_seed(seed: int):
+    np.random.seed(seed)
+    tf.random.set_seed(seed)
